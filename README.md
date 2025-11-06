@@ -1,5 +1,4 @@
-# Water Turbidity Analysis over Hikkaduwa Lake (2024–2025)
-
+# Water Turbidity Mapping over Hikkaduwa Lake, Sri Lanka using Sentinel-2 & Python API
 ## Overview
 This project estimates and visualizes **water turbidity variations** over **Hikkaduwa Lake**, a coastal wetland ecosystem in southern Sri Lanka.  
 Turbidity refers to the **cloudiness or haziness of water** caused by suspended sediments, organic matter, or algal growth, a key indicator of water quality and ecosystem health.
@@ -11,7 +10,7 @@ Studying turbidity near the river mouth helps identify **sediment accumulation z
 ## Objective
 To compute and visualize the **Normalized Difference Turbidity Index (NDTI)** using **Sentinel-2 imagery** and the **Google Earth Engine Python API**, assessing monthly turbidity dynamics for 2024–2025.
 
-### Monthly Water Turbidity Variation over Hikkaduwa Lake (2024–2025)
+### Monthly Water Turbidity Variation over Hikkaduwa Lake (2024)
 <img width="1706" height="590" alt="image" src="https://github.com/user-attachments/assets/487578b5-560c-4039-901a-33cb11239665" />
 
 ## Methodology
@@ -19,7 +18,7 @@ To compute and visualize the **Normalized Difference Turbidity Index (NDTI)** us
 ### 1. Data Sources
 - **Satellite:** Sentinel-2 Level-2A (Surface Reflectance)  
 - **Cloud Mask:** Sentinel-2 Cloud Probability  
-- **Period:** January 2024 – December 2025  
+- **Period:** January 2024 – December 2024  
 - **Region of Interest:** Hikkaduwa Lake, Sri Lanka
 
 ## 2. Tools and Libraries
